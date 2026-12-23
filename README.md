@@ -55,3 +55,5 @@ If you want to say **Thank You** and/or support the active development of `Strap
 ## 🧾 License
 
 This plugin is licensed under the MIT License. See the [LICENSE](https://github.com/dovespire/strapi-country-select/blob/main/LICENSE) file for more information.
+
+Country Select is not affiliated with, endorsed by or sponsored by Strapi Solutions SAS. Strapi is a trademark of Strapi Solutions SAS.
