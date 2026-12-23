@@ -15,6 +15,10 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://dovespire.com/products/country-select">Website</a> · <a href="https://dovespire.com/docs/country-select">Documentation</a>
+</p>
+
 The Strapi Country Select Plugin is a custom plugin for Strapi that allows you to to select countries in `ISO 3166-1 alpha-2` format.
 
 ## ⚙️ Installation
