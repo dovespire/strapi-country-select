@@ -33,11 +33,11 @@ export default {
                 name: 'required',
                 type: 'checkbox',
                 intlLabel: {
-                  id: getTranslation('form.attribute.item.requiredField'),
+                  id: 'content-type-builder.form.attribute.item.requiredField',
                   defaultMessage: 'Required field',
                 },
                 description: {
-                  id: getTranslation('form.attribute.item.requiredField.description'),
+                  id: 'content-type-builder.form.attribute.item.requiredField.description',
                   defaultMessage: "You won't be able to create an entry if this field is empty",
                 },
               },
@@ -45,11 +45,11 @@ export default {
                 name: 'private',
                 type: 'checkbox',
                 intlLabel: {
-                  id: 'form.attribute.item.privateField',
+                  id: 'content-type-builder.form.attribute.item.privateField',
                   defaultMessage: 'Private field',
                 },
                 description: {
-                  id: 'form.attribute.item.privateField.description',
+                  id: 'content-type-builder.form.attribute.item.privateField.description',
                   defaultMessage: 'This field will not show up in the API response',
                 },
               },
